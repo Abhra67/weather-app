@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>আবহাওয়া App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌤️ আবহাওয়া</h1>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="শহরের নাম লিখুন..." />
+      <button onclick="getWeather()">দেখুন</button>
+    </div>
+
+    <div id="errorMsg" class="error hidden"></div>
+
+    <div id="weatherCard" class="card hidden">
+      <div class="city-name" id="cityName"></div>
+      <div class="weather-icon" id="weatherIcon"></div>
+      <div class="temp" id="temp"></div>
+      <div class="desc" id="desc"></div>
+
+      <div class="details">
+        <div class="detail-item">
+          <span>💧 আর্দ্রতা</span>
+          <strong id="humidity"></strong>
+        </div>
+        <div class="detail-item">
+          <span>💨 বাতাস</span>
+          <strong id="wind"></strong>
+        </div>
+        <div class="detail-item">
+          <span>👁️ দৃশ্যমানতা</span>
+          <strong id="visibility"></strong>
+        </div>
+        <div class="detail-item">
+          <span>📊 বায়ুচাপ</span>
+          <strong id="pressure"></strong>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
